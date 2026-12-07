@@ -118,8 +118,8 @@
 	align-items: center;
 	min-height: 2.75rem;
 	padding: 0 1rem;
-	background: #6a6b55;
-	color: #f7f6f2;
+	background: #bfc5b3;
+	color: #2b2e2a;
 	font-family: var(--fonte-texto);
 	font-size: 0.7rem;
 	font-weight: 500;
@@ -141,6 +141,11 @@
 
 :root .menu-cheio-whatsapp:is(:hover, :focus-visible)::before {
 	transform: scaleX(1);
+}
+
+/* Fundo sálvia claro com letra escura; no hover, o fundo escuro entra e a letra fica clara. */
+:root .menu-cheio-whatsapp:is(:hover, :focus-visible) {
+	color: #f7f6f2;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -348,9 +353,9 @@
 	align-self: stretch;
 	min-width: 0;
 	padding: 0 1.25rem;
-	background: #6a6b55;
+	background: #bfc5b3;
 	border: 0;
-	color: #f7f6f2;
+	color: #2b2e2a;
 	font-size: 0.7rem;
 	letter-spacing: 0.24em;
 }
@@ -375,6 +380,10 @@
 :root .cabecalho-whatsapp:hover::before,
 :root .cabecalho-whatsapp:focus-visible::before {
 	transform: scaleX(1);
+}
+
+:root .cabecalho-whatsapp:is(:hover, :focus-visible) {
+	color: #f7f6f2;
 }
 
 /* O aviso no fim: abaixo das perguntas, um fio claro circula sem parar em volta do botão do WhatsApp do menu, até a
@@ -683,8 +692,8 @@
 	--botao-cheio: #565744;
 	padding: 1.05rem 2rem;
 	border: 0;
-	background: #6a6b55;
-	color: #f7f6f2;
+	background: #bfc5b3;
+	color: #2b2e2a;
 	letter-spacing: 0.24em;
 }
 
