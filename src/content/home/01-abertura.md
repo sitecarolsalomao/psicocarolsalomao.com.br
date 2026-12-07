@@ -3,7 +3,7 @@ tipo: abertura
 ancora: Psicoterapia sistêmica com olhar integrativo
 headline: O caminho começa dentro
 conhecaAbordagem: Conheça minha abordagem
-foto: ../../assets/fotos/abertura.jpg
+foto: ../../assets/fotos/abertura.JPG
 fotoAlt: Folhas de samambaia sobre um fundo claro e enevoado
 ---
 
