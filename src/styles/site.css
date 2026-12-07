@@ -118,7 +118,7 @@
 	align-items: center;
 	min-height: 2.75rem;
 	padding: 0 1rem;
-	background: #bfc5b3;
+	background: #a3ab98;
 	color: #2b2e2a;
 	font-family: var(--fonte-texto);
 	font-size: 0.7rem;
@@ -353,7 +353,7 @@
 	align-self: stretch;
 	min-width: 0;
 	padding: 0 1.25rem;
-	background: #bfc5b3;
+	background: #a3ab98;
 	border: 0;
 	color: #2b2e2a;
 	font-size: 0.7rem;
@@ -692,7 +692,7 @@
 	--botao-cheio: #565744;
 	padding: 1.05rem 2rem;
 	border: 0;
-	background: #bfc5b3;
+	background: #a3ab98;
 	color: #2b2e2a;
 	letter-spacing: 0.24em;
 }
