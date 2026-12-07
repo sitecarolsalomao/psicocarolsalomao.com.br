@@ -1790,7 +1790,7 @@
 	:root .abertura-arte::after {
 		background:
 			linear-gradient(0deg, var(--fundo), transparent 60%),
-			linear-gradient(rgb(243 242 238 / 0.45), rgb(243 242 238 / 0.45));
+			linear-gradient(rgb(243 242 238 / 0.2), rgb(243 242 238 / 0.2));
 	}
 
 	:root .abertura-ancora {
