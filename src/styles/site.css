@@ -1765,7 +1765,7 @@
 	}
 
 	:root .abertura-arte .arte {
-		object-position: 70% 35%;
+		object-position: 50% 0%;
 	}
 
 	:root .abertura-arte::after {
