@@ -531,6 +531,16 @@
 	:root .cabecalho-whatsapp {
 		padding-inline: 0.8rem;
 	}
+
+	/* A Carol pediu (07/12): no celular, só o ícone do WhatsApp, sem o número. O número continua no aria-label. */
+	:root .cabecalho-whatsapp .cabecalho-whatsapp-numero {
+		display: none;
+	}
+
+	:root .cabecalho-whatsapp .cabecalho-whatsapp-icone {
+		width: 1.25rem;
+		height: 1.25rem;
+	}
 }
 
 @media (min-width: 40rem) {
