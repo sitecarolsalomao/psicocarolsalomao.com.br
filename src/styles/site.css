@@ -118,7 +118,7 @@
 	align-items: center;
 	min-height: 2.75rem;
 	padding: 0 1rem;
-	background: #6e7258;
+	background: #6a6b55;
 	color: #f7f6f2;
 	font-family: var(--fonte-texto);
 	font-size: 0.7rem;
@@ -348,7 +348,7 @@
 	align-self: stretch;
 	min-width: 0;
 	padding: 0 1.25rem;
-	background: #6e7258;
+	background: #6a6b55;
 	border: 0;
 	color: #f7f6f2;
 	font-size: 0.7rem;
@@ -680,10 +680,10 @@
 }
 
 :root .abertura[data-link='cheio'] .abertura-acoes .link-discreto {
-	--botao-cheio: #5a5e47;
+	--botao-cheio: #565744;
 	padding: 1.05rem 2rem;
 	border: 0;
-	background: #6e7258;
+	background: #6a6b55;
 	color: #f7f6f2;
 	letter-spacing: 0.24em;
 }
