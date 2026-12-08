@@ -1821,11 +1821,11 @@
 	font-size: clamp(1.75rem, 2.9vw, 2.4rem);
 }
 
-/* A citação e o "O que nos adoece" no taupe do botão "Conversar no WhatsApp" do menu, com o texto claro (4,8:1),
-   no lugar do verde-oliva. As variáveis mudam só nos dois blocos, para o rodapé seguir com as dele. */
+/* A citação e o "O que nos adoece" no sálvia médio dos botões "Conversar no WhatsApp" e "Conheça minha abordagem",
+   com o texto escuro (6,5:1). A Carol pediu em 08/12. As variáveis mudam só nos dois blocos, para o rodapé seguir com as dele. */
 :root :is(.faixa-citacao, .secao-o-que-nos-adoece) {
-	--faixa-forte: #72706d;
-	--sobre-faixa-forte: #fbfaf7;
+	--faixa-forte: #a3ab98;
+	--sobre-faixa-forte: #23261f;
 }
 
 /* O rodapé também no taupe do botão do WhatsApp do menu, com o texto claro (4,8:1). */
