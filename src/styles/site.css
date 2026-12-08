@@ -1828,8 +1828,8 @@
 	--sobre-faixa-forte: #23261f;
 }
 
-/* O rodapé também no taupe do botão do WhatsApp do menu, com o texto claro (4,8:1). */
+/* O rodapé também no sálvia médio dos botões, com o texto escuro (6,5:1). A Carol pediu em 08/12. */
 :root .rodape-colunas {
-	--faixa-forte: #72706d;
-	--sobre-faixa-forte: #fbfaf7;
+	--faixa-forte: #a3ab98;
+	--sobre-faixa-forte: #23261f;
 }
