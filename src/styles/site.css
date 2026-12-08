@@ -833,7 +833,8 @@
 }
 
 :root .quem-foto {
-	filter: saturate(0.85);
+	/* Um véu leve, como o da abertura (A Carol pediu em 08/12). */
+	filter: saturate(0.8) contrast(0.88) brightness(1.06);
 	/* A Carol pediu (08/12) a foto inteira, sem corte: o formato segue o da foto nova, que é em pé (2 por 3). */
 	aspect-ratio: 2 / 3;
 }
