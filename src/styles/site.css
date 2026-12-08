@@ -1292,6 +1292,11 @@
 	isolation: isolate;
 }
 
+/* A Carol pediu (08/12): a foto da duna desce um pouco, para aparecer mais do verde da mata e do capim, no alto da foto. */
+:root .convite-arte .arte {
+	object-position: 50% 30%;
+}
+
 /* Mais escuro e com a foto mais visível: sai o tingido do tom das faixas, que achatava a folha, e entra um véu de
    oliva escuro, o do rodapé escurecido, mais denso só atrás do texto. A folha fica nítida nas bordas. */
 :root .convite-arte::after {
