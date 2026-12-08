@@ -5,7 +5,7 @@ titulo: Saúde da mulher e perimenopausa
 pagina: saude-da-mulher
 linkTexto: Ler mais sobre a saúde da mulher
 foto: ../../assets/fotos/saude-da-mulher.jpg
-fotoAlt: Folhas de palmeira claras, em tons de cinza e verde
+fotoAlt: Carol deitada na areia das dunas, de vestido claro, com as mãos sobre a barriga, a mata e o morro ao fundo
 ---
 
 A perimenopausa é a transição que antecede a menopausa e pode durar anos. Ainda se fala pouco dela, e é nela que precisamos de maior compreensão.
