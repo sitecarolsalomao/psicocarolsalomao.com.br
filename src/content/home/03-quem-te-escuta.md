@@ -3,7 +3,7 @@ tipo: quem-te-escuta
 menu: Quem te escuta
 titulo: Quem te escuta
 foto: ../../assets/fotos/carol.jpeg
-fotoAlt: Carol Salomão, sorrindo, ao ar livre, com árvores e céu azul ao fundo
+fotoAlt: Carol Salomão sentada num banquinho de madeira sobre a areia, de kimono marrom e calça clara, com o capim e a mata verde ao fundo
 apresentacao: Sou Carol Salomão, psicóloga clínica, com foco na dinâmica das relações. Dedico os meus estudos à psicologia há mais de dez anos. Aqui, compartilho a perspectiva que direciona minha prática de cuidado.
 trajetoria: Conheça minha trajetória
 formacoes:
