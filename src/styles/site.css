@@ -601,7 +601,7 @@
 	position: absolute;
 	inset: 0;
 	background:
-		linear-gradient(90deg, rgb(243 242 238 / 0.92) 0%, rgb(243 242 238 / 0.8) 30%, rgb(243 242 238 / 0.45) 50%, rgb(243 242 238 / 0.15) 70%, rgb(243 242 238 / 0) 85%),
+		linear-gradient(90deg, rgb(243 242 238 / 0.85) 0%, rgb(243 242 238 / 0.75) 30%, rgb(243 242 238 / 0.45) 50%, rgb(243 242 238 / 0.15) 70%, rgb(243 242 238 / 0) 85%),
 		linear-gradient(0deg, rgb(243 242 238 / 0.85), transparent 35%);
 }
 
