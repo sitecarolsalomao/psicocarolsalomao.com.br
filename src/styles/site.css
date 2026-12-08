@@ -753,17 +753,7 @@
 	background: var(--superficie);
 }
 
-/* A citação e o "O que nos adoece" numa faixa só, no #b8b688: a citação abre a seção. */
-
-:root .secao-o-que-nos-adoece {
-	padding-top: clamp(1.5rem, 3vw, 2.25rem);
-	background: var(--faixa-forte);
-	color: var(--sobre-faixa-forte);
-}
-
-:root .secao-o-que-nos-adoece h2::before {
-	background: var(--sobre-faixa-forte);
-}
+/* A Carol pediu (08/12): a faixa colorida fica só na citação; o "O que nos adoece" volta ao fundo claro, como as outras seções. */
 
 /* Título de um lado e texto do outro, como o "Kind words" da referência: sem foto, a metade direita ficava vazia. */
 @media (min-width: 60rem) {
@@ -1237,7 +1227,7 @@
 
 :root .faixa-citacao {
 	margin: 0;
-	padding: clamp(3.25rem, 6.5vw, 4.75rem) var(--margem) 0;
+	padding: clamp(3.25rem, 6.5vw, 4.75rem) var(--margem);
 	background: var(--faixa-forte);
 	color: var(--sobre-faixa-forte);
 	text-align: center;
@@ -1841,7 +1831,7 @@
 
 /* A citação e o "O que nos adoece" no sálvia médio dos botões "Conversar no WhatsApp" e "Conheça minha abordagem",
    com o texto escuro (6,5:1). A Carol pediu em 08/12. As variáveis mudam só nos dois blocos, para o rodapé seguir com as dele. */
-:root :is(.faixa-citacao, .secao-o-que-nos-adoece) {
+:root .faixa-citacao {
 	--faixa-forte: #a3ab98;
 	--sobre-faixa-forte: #23261f;
 }
