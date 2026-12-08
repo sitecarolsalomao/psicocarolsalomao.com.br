@@ -832,6 +832,14 @@
 	gap: 2rem;
 }
 
+/* No celular, a foto fica centralizada, e não encostada à esquerda (A Carol pediu em 08/12). */
+@media (max-width: 51.99rem) {
+	:root .quem-foto {
+		display: block;
+		margin-inline: auto;
+	}
+}
+
 :root .quem-foto {
 	/* Um véu leve, como o da abertura (A Carol pediu em 08/12). */
 	filter: saturate(0.8) contrast(0.88) brightness(1.06);
@@ -1106,6 +1114,8 @@
 	:root .quem-texto {
 		grid-column: 3 / -1;
 		grid-row: 1;
+		/* A Carol pediu (08/12) o texto no meio da altura da foto, e não colado em cima. */
+		align-self: center;
 		padding-bottom: 1.5rem;
 	}
 
