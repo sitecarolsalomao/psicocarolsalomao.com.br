@@ -3,7 +3,7 @@ tipo: abordagem
 menu: Abordagem
 titulo: Uma escuta tecida pela ciência e sensibilidade
 foto: ../../assets/fotos/abordagem.jpg
-fotoAlt: Folha verde-acinzentada com gotas de chuva, as nervuras aparentes
+fotoAlt: A mão de Carol, de kimono marrom, tocando de leve o capim alto das dunas
 cards:
   - icone: vinculos
     titulo: Terapia Sistêmica
