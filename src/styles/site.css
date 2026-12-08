@@ -748,7 +748,9 @@
 
 /* A alternância entre as seções é o que marca cada uma. */
 
+/* A Carol pediu (08/12): o "Não adoecemos sozinhas" no fundo claro, e o tom palha fica só na Saúde da mulher. */
 :root .secao-quem,
+:root .secao-o-que-nos-adoece,
 :root .secao-saberes-complementares {
 	background: var(--superficie);
 }
