@@ -832,7 +832,7 @@
 
 /* A foto da Abordagem com um esfumaçado leve, para tirar o brilho (A Carol pediu em 08/12). */
 :root .abordagem-arte .arte {
-	filter: saturate(0.8) contrast(0.85) brightness(1.03);
+	filter: saturate(0.7) contrast(0.78) brightness(1.06);
 }
 
 :root .quem-foto {
