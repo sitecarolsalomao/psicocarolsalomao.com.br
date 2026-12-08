@@ -835,6 +835,11 @@
 	filter: saturate(0.7) contrast(0.78) brightness(1.06);
 }
 
+/* A foto da Saúde da mulher com um véu mais leve que o da Abordagem, para suavizar sem acinzentar a pele (A Carol pediu em 08/12). */
+:root .arte-saude-da-mulher {
+	filter: saturate(0.92) contrast(0.9) brightness(1.04);
+}
+
 :root .quem-foto {
 	/* Um véu leve, como o da abertura (A Carol pediu em 08/12). */
 	filter: saturate(0.8) contrast(0.88) brightness(1.06);
