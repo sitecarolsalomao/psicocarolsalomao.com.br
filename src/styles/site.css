@@ -838,13 +838,6 @@
 		display: block;
 		margin-inline: auto;
 	}
-
-	/* O título também centralizado embaixo da foto, com a barrinha junto; o texto segue alinhado à esquerda. */
-	:root .secao-quem h2 {
-		grid-template-columns: 1.5rem auto;
-		width: fit-content;
-		margin-inline: auto;
-	}
 }
 
 :root .quem-foto {
