@@ -830,10 +830,7 @@
 	}
 }
 
-/* A foto da Abordagem com um esfumaçado leve, para tirar o brilho (A Carol pediu em 08/12). */
-:root .abordagem-arte .arte {
-	filter: saturate(0.7) contrast(0.78) brightness(1.06);
-}
+/* A foto da Abordagem sem véu, com as cores originais, no computador e no celular (A Carol pediu em 08/12). */
 
 /* A foto da Saúde da mulher com um véu mais leve que o da Abordagem, para suavizar sem acinzentar a pele (A Carol pediu em 08/12). */
 :root .arte-saude-da-mulher {
