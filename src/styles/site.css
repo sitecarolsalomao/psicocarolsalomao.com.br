@@ -839,11 +839,6 @@
 	filter: saturate(0.92) contrast(0.9) brightness(1.04);
 }
 
-/* A foto da Alquimia de saberes com o mesmo véu leve, para baixar o verde sem tirar a vida (A Carol pediu em 08/12). */
-:root .arte-saberes-complementares {
-	filter: saturate(0.92) contrast(0.9) brightness(1.04);
-}
-
 :root .quem-foto {
 	/* Um véu leve, como o da abertura (A Carol pediu em 08/12). */
 	filter: saturate(0.8) contrast(0.88) brightness(1.06);
