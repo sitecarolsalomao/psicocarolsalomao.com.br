@@ -1931,3 +1931,10 @@
 	--botao-cheio: #a3ab98;
 	--botao-sobre: #2b2e2a;
 }
+
+/* O "Conversar no WhatsApp" no fim das páginas de "Ler mais": no hover e no clique, o mesmo sálvia do botão do menu,
+   com o texto escuro, no lugar do cinza de antes (a Carol pediu em 09/12). */
+:root .pagina-fecho .botao {
+	--botao-cheio: #a3ab98;
+	--botao-sobre: #2b2e2a;
+}
