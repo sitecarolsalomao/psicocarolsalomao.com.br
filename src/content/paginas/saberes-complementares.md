@@ -5,7 +5,7 @@ descricao: O Ayurveda e a Psicologia do Yoga como estudos que ampliam o olhar da
 abertura: Aqui, compartilho o que nutre os meus estudos complementares através do Ayurveda e da Psicologia do Yoga.
 alquimia: Para que o cuidado seja profundo, acredito em uma alquimia de saberes. Em meu trabalho, a psicologia moderna atua como o recipiente, a base sólida e segura que oferece a estrutura necessária para olharmos para nossos padrões.
 fotoAlquimia: ../../assets/fotos/pagina-saberes-alquimia.jpg
-fotoAlquimiaAlt: Folhas pequenas iluminadas pelo sol baixo, com o fundo desfocado
+fotoAlquimiaAlt: Carol de vestido branco, sentada entre pinheiros altos, segurando uma xícara, no meio da mata
 trechos:
   - titulo: O Ayurveda
     texto: Dedico-me ao estudo do Ayurveda e do Yoga como forma de ampliar minha percepção, buscando nessas tradições as ferramentas que me permitem enxergar além do sintoma, em toda a sua complexidade. No Ayurveda, encontro uma sabedoria milenar que percebe a saúde de forma integrativa, considerando o meio em que vivemos e o elo entre corpo, mente e estilo de vida.

@@ -1814,7 +1814,8 @@
 	height: auto;
 	aspect-ratio: 16 / 9;
 	object-fit: cover;
-	object-position: center 60%;
+	/* Mais para baixo desde 09/12, para a foto da Carol na floresta aparecer inteira, com os pés (era 60%). */
+	object-position: center 80%;
 }
 
 @media (min-width: 40rem) {
