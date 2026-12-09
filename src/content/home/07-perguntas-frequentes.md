@@ -4,4 +4,4 @@ menu: Perguntas frequentes
 titulo: Perguntas frequentes
 ---
 
-Reuni aqui as dúvidas que costumam aparecer antes do primeiro contato. Se a tua não estiver aqui, pode me escrever no WhatsApp.
+Antes de começar, é comum surgirem algumas dúvidas. Aqui estão algumas das que mais aparecem. Se você ainda tiver alguma pergunta, me escreve no WhatsApp.
