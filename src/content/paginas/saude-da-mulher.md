@@ -24,6 +24,7 @@ lugares:
   - Puerpério
   - Perimenopausa
   - Menopausa
+  - Pós-menopausa
 ---
 
 A partir dessa integração, o cuidado psicoterapêutico volta-se para a mulher de forma cíclica, oferecendo um espaço seguro que dialoga com a totalidade do seu ser.
