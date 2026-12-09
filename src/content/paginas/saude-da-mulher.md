@@ -3,7 +3,7 @@ tipo: partes
 titulo: Saúde da mulher e perimenopausa
 descricao: "Psicoterapia online para mulheres em cada fase da vida: puberdade, puerpério, perimenopausa e menopausa."
 foto: ../../assets/fotos/pagina-saude-dunas.jpg
-fotoAlt: Carol deitada na areia das dunas, de vestido claro, com as mãos sobre a barriga, a mata e o morro ao fundo
+fotoAlt: Carol deitada na areia das dunas, de vestido claro, com as duas mãos sobre o ventre, a mata e o morro ao fundo
 partes:
   - titulo: Ciclos e ritmos
     texto: A saúde da mulher exige uma escuta capaz de integrar a ciência da psicologia à sensibilidade dos nossos ciclos e ritmos. No meu trabalho, as transformações que atravessam corpos e emoções são acolhidas sob o olhar da saúde integrativa.
