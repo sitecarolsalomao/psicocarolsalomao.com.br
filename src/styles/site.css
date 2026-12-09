@@ -1364,8 +1364,9 @@
 	list-style: none;
 }
 
+/* A navegação um pouco menor, a pedido da Carol (09/12): era 0,75rem. */
 :root .rodape-navegacao .rodape-link {
-	font-size: 0.75rem;
+	font-size: 0.68rem;
 	font-weight: 500;
 	letter-spacing: 0.16em;
 	text-decoration: none;
@@ -1388,8 +1389,8 @@
 }
 
 :root .rodape-selo {
-	width: 5.5rem;
-	height: 5.5rem;
+	width: 4.5rem;
+	height: 4.5rem;
 	margin-bottom: 0.6rem;
 	padding: 1.1rem;
 	border-radius: 50%;
@@ -1397,8 +1398,9 @@
 	color: var(--texto);
 }
 
+/* O nome menor e mais delicado, a pedido da Carol (09/12): era 1,5rem. */
 :root .rodape-colunas .rodape-nome {
-	font-size: 1.5rem;
+	font-size: 1.1rem;
 	font-weight: 300;
 	letter-spacing: 0.06em;
 	text-transform: uppercase;
@@ -1465,29 +1467,53 @@
 	:root .rodape-navegacao ul {
 		justify-content: center;
 	}
+
+	/* No celular, o nome e a plantinha vêm primeiro, e o aviso também centralizado. */
+	:root .rodape-marca {
+		order: -1;
+	}
+
+	:root .rodape-colunas .rodape-aviso {
+		text-align: center;
+	}
 }
 
-/* No computador: o nome à esquerda, a navegação no meio e o contato à direita, e embaixo uma linha fina com os dados e a política (09/12). */
+/* No computador também tudo centralizado, um bloco embaixo do outro: a plantinha e o nome, a navegação numa linha,
+   o WhatsApp com o e-mail embaixo, e a linha fina com os dados e a política (a Carol escolheu em 09/12). */
 @media (min-width: 52rem) {
 	:root .rodape-grade {
-		grid-template-columns: 1.2fr auto 1fr;
-		align-items: start;
-		gap: 4rem;
+		grid-template-columns: minmax(0, 1fr);
+		justify-items: center;
+		gap: 2.25rem;
+		text-align: center;
 	}
 
 	:root .rodape-marca {
-		justify-items: start;
-		text-align: left;
+		order: -1;
 	}
 
+	:root .rodape-navegacao,
 	:root .rodape-contato {
-		justify-items: end;
-		text-align: right;
+		display: grid;
+		justify-items: center;
+		text-align: center;
 	}
 
+	:root .rodape-navegacao .rodape-titulo,
+	:root .rodape-contato .rodape-titulo {
+		display: none;
+	}
+
+	:root .rodape-navegacao ul {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: center;
+		gap: 0.6rem 2rem;
+	}
+
+	:root .rodape-colunas .rodape-aviso,
 	:root .rodape-colunas .rodape-pe {
-		justify-content: space-between;
-		text-align: left;
+		text-align: center;
 	}
 }
 
