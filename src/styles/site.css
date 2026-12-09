@@ -1439,20 +1439,55 @@
 }
 
 :root .rodape-colunas .rodape-pe {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 0.5rem 2rem;
 	margin: 0;
 	color: var(--sobre-faixa-forte);
+	font-size: 0.8rem;
+	text-align: center;
 }
 
+:root .rodape-colunas .rodape-pe p {
+	margin: 0;
+}
+
+/* No celular, tudo centralizado, uma coluna embaixo da outra (a Carol pediu em 09/12). */
+@media (max-width: 51.99rem) {
+	:root .rodape-navegacao,
+	:root .rodape-contato {
+		display: grid;
+		justify-items: center;
+		text-align: center;
+	}
+
+	:root .rodape-navegacao ul {
+		justify-content: center;
+	}
+}
+
+/* No computador: o nome à esquerda, a navegação no meio e o contato à direita, e embaixo uma linha fina com os dados e a política (09/12). */
 @media (min-width: 52rem) {
 	:root .rodape-grade {
-		grid-template-columns: 1fr auto 1fr;
+		grid-template-columns: 1.2fr auto 1fr;
 		align-items: start;
-		gap: 3rem;
+		gap: 4rem;
+	}
+
+	:root .rodape-marca {
+		justify-items: start;
+		text-align: left;
 	}
 
 	:root .rodape-contato {
 		justify-items: end;
 		text-align: right;
+	}
+
+	:root .rodape-colunas .rodape-pe {
+		justify-content: space-between;
+		text-align: left;
 	}
 }
 
