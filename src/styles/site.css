@@ -1464,8 +1464,21 @@
 		text-align: center;
 	}
 
+	/* No celular, os links numa coluna só, centralizados e um pouco menores, logo abaixo do nome (a Carol pediu em 09/12). */
 	:root .rodape-navegacao ul {
+		grid-template-columns: max-content;
 		justify-content: center;
+		justify-items: center;
+		gap: 0.7rem;
+	}
+
+	:root .rodape-navegacao .rodape-link {
+		font-size: 0.58rem;
+	}
+
+	:root .rodape-navegacao .rodape-titulo,
+	:root .rodape-contato .rodape-titulo {
+		display: none;
 	}
 
 	/* No celular, o nome e a plantinha vêm primeiro, e o aviso também centralizado. */
