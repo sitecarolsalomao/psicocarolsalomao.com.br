@@ -1911,3 +1911,10 @@
 	--faixa-forte: #a3ab98;
 	--sobre-faixa-forte: #23261f;
 }
+
+/* Os "Ler mais" da Saúde da mulher e dos Saberes complementares: no hover e no clique, o fundo que entra é o mesmo
+   sálvia do botão "Conversar no WhatsApp" do menu, com o texto escuro, e não mais o cinza de antes (a Carol pediu em 09/12). */
+:root .link-seta {
+	--botao-cheio: #a3ab98;
+	--botao-sobre: #2b2e2a;
+}
