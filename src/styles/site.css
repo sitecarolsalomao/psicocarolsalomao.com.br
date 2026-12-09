@@ -1635,6 +1635,29 @@
 	}
 }
 
+/* A Carol pediu (09/12): na Saúde da mulher, a foto das dunas pequena e inteira, centralizada antes do título, e o
+   texto embaixo, na largura toda. Vale para o computador e para o celular, sem véu. */
+:root .pagina-saude .quadro {
+	grid-template-columns: minmax(0, 1fr);
+}
+
+:root .pagina-saude .quadro-arte {
+	order: -1;
+	position: static;
+	padding: clamp(1.75rem, 5vw, 3rem) clamp(1.25rem, 4.5vw, 3.5rem) 0;
+}
+
+:root .pagina-saude .quadro-arte .arte {
+	position: static;
+	display: block;
+	width: min(100%, 30rem);
+	height: auto;
+	max-height: none;
+	aspect-ratio: 3 / 2;
+	margin-inline: auto;
+	object-fit: cover;
+}
+
 /* O fio com os lugares que ela enumera: deitado no computador, em pé no celular. */
 
 :root .fio {
