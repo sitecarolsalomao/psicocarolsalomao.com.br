@@ -1964,3 +1964,33 @@
 	--botao-cheio: #a3ab98;
 	--botao-sobre: #2b2e2a;
 }
+
+/* Só no celular, na Saúde da mulher da página principal: a foto sobe para logo abaixo do título, antes do texto e do
+   "Ler mais" (a Carol pediu em 10/12). No computador continua lado a lado. */
+@media (max-width: 55.99rem) {
+	:root .secao-saude-da-mulher .aprofundamento {
+		gap: 1.5rem;
+	}
+
+	:root .secao-saude-da-mulher .aprofundamento-texto {
+		display: contents;
+	}
+
+	:root .secao-saude-da-mulher .aprofundamento h2 {
+		order: 1;
+		margin-bottom: 0;
+	}
+
+	:root .secao-saude-da-mulher .aprofundamento-arte {
+		order: 2;
+	}
+
+	:root .secao-saude-da-mulher .aprofundamento .corpo {
+		order: 3;
+	}
+
+	:root .secao-saude-da-mulher .aprofundamento .link-seta {
+		order: 4;
+		justify-self: start;
+	}
+}
