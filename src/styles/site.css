@@ -2000,6 +2000,6 @@
 
 	:root .secao-saude-da-mulher .aprofundamento .link-seta {
 		order: 4;
-		justify-self: start;
+		justify-self: center;
 	}
 }
