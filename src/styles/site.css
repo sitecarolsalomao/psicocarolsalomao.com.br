@@ -740,6 +740,13 @@
 	background: var(--acento);
 }
 
+/* No celular, todos os títulos das seções um pouco menores, no mesmo padrão (a Carol pediu em 10/12). */
+@media (max-width: 55.99rem) {
+	:root .secao h2 {
+		font-size: clamp(1.1rem, 5.4vw, 1.7rem);
+	}
+}
+
 /* Menos espaço entre as seções, a pedido dela: o de antes, de até 7rem em cima e embaixo, separava demais. */
 
 :root .secao {
@@ -1976,9 +1983,11 @@
 		display: contents;
 	}
 
+	/* O título numa linha só no celular, um pouco menor (a Carol pediu em 10/12). */
 	:root .secao-saude-da-mulher .aprofundamento h2 {
 		order: 1;
 		margin-bottom: 0;
+		max-width: none;
 	}
 
 	:root .secao-saude-da-mulher .aprofundamento-arte {
