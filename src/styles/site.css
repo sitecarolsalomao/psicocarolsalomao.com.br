@@ -2011,3 +2011,11 @@
 		justify-self: center;
 	}
 }
+
+/* Só no notebook, na foto dos livros das Formações complementares: o quadro é largo e baixo, então o
+   enquadramento desce para a pilha aparecer inteira, com o livro da menopausa (10/12). No celular a foto não é cortada. */
+@media (min-width: 62rem) {
+	:root .arte-pagina-saberes {
+		object-position: center 92%;
+	}
+}

@@ -20,7 +20,7 @@ formacoes:
   - Formação em Ayurveda, Satya Escola de Ayurveda
   - Curso A Psicologia do Yoga, com o Prof. Jorge Knak, na tradição de Krishnamacharya
 foto: ../../assets/fotos/pagina-saberes.jpg
-fotoAlt: Dois livros empilhados e uma planta num vaso, sobre uma mesa de madeira
+fotoAlt: Pilha de livros sobre a areia das dunas, entre capins, com a mata ao fundo
 ---
 
 Estudo saberes de tradições orientais que enriquecem a minha caminhada. Eles não substituem a base da minha prática, que é a psicologia científica, de tradição ocidental. No atendimento, ofereço psicoterapia fundamentada na abordagem sistêmica.
