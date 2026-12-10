@@ -18,7 +18,7 @@ partes:
     texto: |
       Muitas vezes, o que chamamos de adoecimento é, na verdade, o impacto de uma contemporaneidade exaustiva que não respeita o tempo que o corpo necessita para as travessias com consciência e presença.
 
-      Minha intenção é acompanhar mulheres nesse percurso, ajudando-as a reconhecer essas alterações e a navegar pelas pressões sociais com mais consciência.
+      Minha intenção é acompanhar mulheres nesse percurso, para que possam reconhecer essas mudanças e atravessar as pressões sociais com mais clareza e cuidado consigo mesmas.
 lugares:
   - Puberdade
   - Puerpério
