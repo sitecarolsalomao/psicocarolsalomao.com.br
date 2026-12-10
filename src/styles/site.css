@@ -1925,8 +1925,10 @@
 		text-transform: none;
 	}
 
+	/* "O caminho começa dentro" um pouco menor no celular, a pedido da Carol (10/12): era 2rem. */
 	:root .abertura-headline {
 		margin-bottom: 0.9rem;
+		font-size: 1.75rem;
 	}
 
 	:root .abertura-texto {
