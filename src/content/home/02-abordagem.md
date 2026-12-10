@@ -22,3 +22,5 @@ cards:
 Entendo as relações como os principais lugares de encontro, sendo possível reconhecer nossas dores, e também descobrir nossas maiores possibilidades de autorregulação e florescimento. Minha prática é fundamentada na Psicologia Sistêmica, através de um olhar que compreende a nossa subjetividade não como algo isolado, mas como um reflexo das relações que construímos e dos sistemas que atravessam a nossa história.
 
 Minha escuta clínica é tecida pelo diálogo entre a Terapia Sistêmica, a clareza da TCC e os estudos sobre o trauma, reconhecendo as marcas que reverberam nos vínculos e no corpo. Essa integração permite reconhecer vivências dolorosas, e muitas vezes silenciosas, refletindo nas emoções e na forma como construímos nossos vínculos. Para contribuir com essa dança de saberes, integro os princípios da Terapia Focada na Compaixão (TFC), uma abordagem que traz a tradição budista como uma de suas fundações centrais.
+
+Inspirada nos estudos da saúde integrativa e no modelo biopsicossocial, incluo na escuta aspectos da tua rotina, como o sono, a alimentação e o movimento, que influenciam o humor e a regulação emocional.
