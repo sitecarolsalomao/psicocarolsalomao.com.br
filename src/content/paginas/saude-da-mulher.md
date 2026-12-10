@@ -13,7 +13,7 @@ partes:
 
       A ansiedade e a exaustão que atravessam a vida de muitas mulheres nascem da sobrecarga de papéis acumulados, como filhas, mães e cuidadoras. Sem o espaço para refletir sobre essas exigências, o corpo e a mente inevitavelmente sinalizam através do adoecimento emocional.
   - titulo: A perimenopausa
-    texto: "Atualmente, aprofundo meus estudos para compreender as transições cerebrais e emocionais que acompanham as mulheres na perimenopausa. Não vejo como uma perda, mas sim como um convite para entender que vai muito além das alterações hormonais: trata-se de um caminho de redescobertas."
+    texto: "Atualmente, aprofundo meus estudos para compreender as transições cerebrais e emocionais que acompanham as mulheres na perimenopausa. Vejo a perimenopausa não como uma perda, mas como um convite a entender que ela vai muito além das alterações hormonais. Trata-se de um rito de passagem para a menopausa, um caminho de redescobertas."
   - titulo: O tempo do corpo
     texto: |
       Muitas vezes, o que chamamos de adoecimento é, na verdade, o impacto de uma contemporaneidade exaustiva que não respeita o tempo que o corpo necessita para as travessias com consciência e presença.
