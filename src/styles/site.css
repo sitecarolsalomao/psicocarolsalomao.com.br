@@ -740,10 +740,11 @@
 	background: var(--acento);
 }
 
-/* No celular, todos os títulos das seções um pouco menores, no mesmo padrão (a Carol pediu em 10/12). */
+/* No celular, todos os títulos das seções um pouco menores que antes (era 1,7rem), no mesmo padrão, mas ainda bem
+   maiores que o texto, para não perder a hierarquia (a Carol pediu em 10/12). */
 @media (max-width: 55.99rem) {
 	:root .secao h2 {
-		font-size: clamp(1.1rem, 5.4vw, 1.7rem);
+		font-size: clamp(1.4rem, 6.4vw, 1.6rem);
 	}
 }
 
