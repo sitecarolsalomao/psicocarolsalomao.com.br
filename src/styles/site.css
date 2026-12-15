@@ -2030,7 +2030,8 @@
 			linear-gradient(0deg, rgb(243 242 238 / 0.6), transparent 25%);
 	}
 
+	/* Um pouquinho mais baixo, a pedido da Carol (15/12), para a sombra ficar inteira acima do texto (era 9rem, 22vh, 13rem). */
 	:root .abertura[data-altura='meio'] {
-		padding-top: clamp(9rem, 22vh, 13rem);
+		padding-top: clamp(11.5rem, 29vh, 17rem);
 	}
 }
