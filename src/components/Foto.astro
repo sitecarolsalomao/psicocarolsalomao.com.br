@@ -10,8 +10,9 @@ interface Props {
 	lugar: string;
 	// A foto que aparece na primeira tela carrega antes das outras.
 	prioridade?: boolean;
-	// A foto que ocupa a tela inteira (a abertura) vai em tamanho maior, para não ficar borrada em telas como a do
-	// MacBook, que precisam de quase 3.000 px. A Carol notou a perda de qualidade em 15/12.
+	// As fotos que ocupam a largura toda (a abertura e a da mata nos Saberes) vão em tamanho maior, para não ficarem
+	// borradas em telas como a do MacBook, que precisam de quase 3.000 px. As outras vão até 1920 px (eram 960).
+	// A Carol notou a perda de qualidade em 15/12. Cada aparelho continua baixando só o tamanho de que precisa.
 	larga?: boolean;
 }
 
@@ -22,7 +23,7 @@ const { src, alt, lugar, prioridade = false, larga = false } = Astro.props;
 	class={`arte arte-${lugar}`}
 	src={src}
 	alt={alt}
-	widths={larga ? [640, 960, 1600, 2400, 3000] : [480, 960]}
+	widths={larga ? [640, 960, 1600, 2400, 3000] : [480, 960, 1440, 1920]}
 	sizes={larga ? '100vw' : '(min-width: 60rem) 60vw, 100vw'}
 	loading={prioridade ? 'eager' : 'lazy'}
 	fetchpriority={prioridade ? 'high' : 'auto'}
