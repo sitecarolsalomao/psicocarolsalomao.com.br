@@ -2030,8 +2030,9 @@
 			linear-gradient(0deg, rgb(243 242 238 / 0.6), transparent 25%);
 	}
 
-	/* Um pouquinho mais baixo, a pedido da Carol (15/12), para a sombra ficar inteira acima do texto (era 9rem, 22vh, 13rem). */
+	/* Um pouquinho mais baixo, a pedido da Carol (15/12), para a sombra ficar inteira acima do texto. Desceu duas vezes:
+	   era clamp(9rem, 22vh, 13rem), depois clamp(11.5rem, 29vh, 17rem). Mais que isso, o botão encosta no fim da foto. */
 	:root .abertura[data-altura='meio'] {
-		padding-top: clamp(11.5rem, 29vh, 17rem);
+		padding-top: clamp(14rem, 39vh, 21rem);
 	}
 }
