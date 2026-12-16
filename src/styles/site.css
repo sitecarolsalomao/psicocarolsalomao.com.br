@@ -1897,7 +1897,8 @@
    primeira tela, mesmo no iPhone SE com as barras do Safari, onde sobram 553 px. */
 @media (max-width: 48rem) {
 	:root .abertura {
-		--altura-foto: clamp(4.5rem, 100svh - 30rem, 11rem);
+		/* Teto da faixa subiu de 11rem para 15rem (16/12), para a Carol aparecer maior na foto nova. Para voltar, 11rem. */
+		--altura-foto: clamp(4.5rem, 100svh - 30rem, 15rem);
 		min-height: 0;
 		padding-top: calc(var(--altura-foto) + 1.25rem);
 		padding-bottom: 3rem;
